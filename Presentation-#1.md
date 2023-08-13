@@ -1,8 +1,6 @@
 
 # DataYa
 
-[[_TOC_]]
-
  
 # Section 1. Introducion
 
