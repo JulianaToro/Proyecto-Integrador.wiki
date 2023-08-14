@@ -51,29 +51,17 @@ Product users can be executives, managers, analysts and staff from different are
 ## 1.4.	Definitions
 * _Insights:_
 
-* _Dashboards:_
-
-* _Alerts:_
-
 * _Predictive Analytics:_
 
 * _Real-time collection:_
 
-* _Data processing:_
-
-* _Analysis of data:_
-
-* _Reports:_
+* _Data analysis and processing:_
 
 * _User interface:_
 
 * _Technological infrastructure:_
 
-* _Processing speed:_
-
-* _Access control:_
-
-* _System integration:_
+* _Digital systems integration:_
 
 
 # Section 2. References
