@@ -83,3 +83,11 @@ To manage the company, it is based on the information that is generated in it, i
 
 ## 3.6.	Desing constraints
 
+# Bibliography
+
+* Mamani, Y. (2018). Business Intelligence: tools for decision-making in business processes. Micaela Bastidas National University of Apurimac.
+* Espino Timon, C. (2017). Predictive analysis: techniques and models used and applications of the same-Open Source tools that allow its use.
+* Medina La Plata, E.H. (2014). Business Intelligence: information as a competitive weapon.
+* Peña, S. (2017). Analysis of data. Bogota: AREANDINA. University Foundation of the Andean Area.
+* Proaño, M.F., Orellana, S.Y., & Martillo, I.O. (2018). Information systems and their importance in the digital transformation of the current company. Magazine spaces, 39(45).
+* Riquelme Santos, J.C., Ruiz, R., & Gilbert, K. (2006). Data mining: Concepts and trends. Artificial Intelligence: Ibero-American Journal of Artificial Intelligence, 10 (29), 11-18.
