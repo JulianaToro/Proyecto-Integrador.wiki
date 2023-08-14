@@ -77,7 +77,7 @@ Product users can be executives, managers, analysts and staff from different are
 
 
 # Section 2. References
-
+According to Peña, S. (2017). Analysis of data. Currently the processes of globalization, the immediacy of information, technologies and new organizational challenges, data has become the most important input for companies. They are becoming the most relevant input for decision-making, as well as for making the respective adjustments to their processes and implementation of possible strategies. The above allows a company or organization to carry out an intelligent systematization of the data, which allows a better understanding of the company, from the point of view of PROAÑO, M. F., ORELLANA, S. Y., & MARTILLO, I. O. (2018) . Information systems and their importance in the digital transformation of the current company. Magazine spaces, 39(45). Information systems are a component derived from the General Systems Theory (Van Gigch, 1987; Bertoglio & Johansen, 1982), so they must be analyzed following the parameters of this theory. Hence, analysts are concerned first with studying the organizational system or the entity in which information systems function, in order to understand the context and implications of that environment globally.
 
 # Section 3: Specific requirements
 
