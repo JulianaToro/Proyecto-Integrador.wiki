@@ -1,7 +1,6 @@
 
 # DataYa
 
- 
 # Section 1. Introducion
 
 ## 1.1.	Purpose
