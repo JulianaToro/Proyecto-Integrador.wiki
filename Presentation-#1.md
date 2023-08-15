@@ -83,16 +83,26 @@ The user interface, in addition to being the starting point for a new experience
 # Section 3: Specific requirements
 
 ## 3.1.	External interfaces 
+As a pivotal aspect of the software development process, the consideration of external interfaces holds significant importance. While this project's focus does not encompass the direct development of a user interface, an alternative approach is envisaged. Specifically, the utilization of an external resource or an Application Programming Interface (API) is contemplated to facilitate the visualization of data, effectively serving as the user interface. This strategic decision acknowledges the potential benefits of harnessing existing tools to enhance the user experience without the need for building an interface from scratch.
+
+Moreover, it is worth noting that security interfaces, while not explicitly included as a requirement within the scope of the initial version, are underscored as an imperative aspect. Although not immediately addressed in this phase, security interfaces have been recognized as a high-priority consideration for subsequent iterations. The intention to incorporate security interfaces aligns with the overarching commitment to safeguarding data, ensuring user privacy, and maintaining the software's integrity.
 
 ## 3.2.	Functions
 
 ## 3.3.	Usability requirements
 
 ## 3.4.	Performance requirements
+_Response Time:_ The focus is on real-time data delivery. The software doesn't settle for static or dated information—it's all about swift updates that keep users in the loop instantly.
+
+_Scalability:_ While the current version won't grapple with extensive data loads, the design takes the future into account. It's tailored for growth, poised to effortlessly handle larger processes down the line (the final version)
+
+_Availability:_ The software's allure lies in its real-time data access. Ensuring uninterrupted service is paramount—it's a commitment to constant readiness for users (up to 98%)
 
 ## 3.5.	Logical database requirements
+The data base must be cleaned and organized to make it ready for the analytics process. This takes into account certain parameters so it can be used efficiently and effectively in the process
 
-## 3.6.	Desing constraints
+## 3.6.	Desing constraints for the first version
+Hardware and performance constraints for a large database. Security constraints must be take into account for the final version of the software, however, in the scope of the test database it is not required
 
 # Bibliography
 
