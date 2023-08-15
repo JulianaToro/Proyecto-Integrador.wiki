@@ -115,6 +115,29 @@ _Alerts and notifications (optional):_
 
 ## 3.3.	Usability requirements
 
+_Intuitive interface:_
+* API implementation for an intuitive and user-friendly interface.
+* Logical organization of features and options for easy navigation.
+
+_Clear and concise display:_
+* Presentation of data and insights in a way that is visually pleasing and easy to understand.
+* Use of tables, graphs, and other effective visuals to display information.
+
+_Quick response time:_
+* Quick response to user requests colo the generation of reports and visualizations.
+* Minimization of the loading time of the dashboards and processed data.
+
+_Compatibility and accessibility:_
+* Guarantee that the interface is compatible with various devices and browsers
+* Compliance with accessibility standards to allow use by users.
+
+_Intuitive interaction (optional):_
+* Fluid interaction with visualizations, allowing exploration of details and parameter adjustments.
+* Interaction with the data in the dashboards, to obtain more details of the insights.
+
+_Security and privacy (optional):_
+* Implementation of security measures that are transparent and easy to understand for users.
+* Guarantee of data privacy and important information.
 
 ## 3.4.	Performance requirements
 _Response Time:_ The focus is on real-time data delivery. The software doesn't settle for static or dated information—it's all about swift updates that keep users in the loop instantly.
