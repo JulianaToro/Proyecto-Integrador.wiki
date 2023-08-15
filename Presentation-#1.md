@@ -89,31 +89,32 @@ Moreover, it is worth noting that security interfaces, while not explicitly incl
 ## 3.2.	Functions
 
 _Real-time data collection:_
-• Connection to various compatible data sources and internal company systems.
-• Continuous updating of the data to keep it synchronized in real time.
+* Connection to various compatible data sources and internal company systems.
+* Continuous updating of the data to keep it synchronized in real time.
 
 _Data processing and analysis:_
-• Application of analysis algorithms and statistical techniques to discover patterns and trends.
-• Identification of significant relationships between data.
-• Production of relevant insights.
+* Application of analysis algorithms and statistical techniques to discover patterns and trends.
+* Identification of significant relationships between data.
+* Production of relevant insights.
 
 _Generation of reports and dashboards_
-• Creation of reports that summarize the results of the analysis.
-• Development of dashboards that visually present key data and insights.
-• Ability to filter and explore the data in the dashboards.
+* Creation of reports that summarize the results of the analysis.
+* Development of dashboards that visually present key data and insights.
+* Ability to filter and explore the data in the dashboards.
 
 _Integration with existing systems:_
-• Fluid connection with existing business systems such as ERPs and CMRs databases.
-• Transfer of analysis results and data between integrated systems.
+* Fluid connection with existing business systems such as ERPs and CMRs databases.
+* Transfer of analysis results and data between integrated systems.
 
 _Predictive Analytics (optional):_
-• Implementation of predictive models to generate forecasts and anticipate future trends.
-• Visualization of predictive analysis in reports and dashboards.
+* Implementation of predictive models to generate forecasts and anticipate future trends.
+* Visualization of predictive analysis in reports and dashboards.
 
 _Alerts and notifications (optional):_
-• Automatic sending of notifications in real time to users.
+* Automatic sending of notifications in real time to users.
 
 ## 3.3.	Usability requirements
+
 
 ## 3.4.	Performance requirements
 _Response Time:_ The focus is on real-time data delivery. The software doesn't settle for static or dated information—it's all about swift updates that keep users in the loop instantly.
