@@ -50,8 +50,10 @@ Product users can be executives, managers, analysts and staff from different are
 
 ## 1.4.	Definitions
 * _Insights:_
+It is a thought, combination of facts, or analysis of data, that induces a meaning and generates an understanding of a case or problem that can benefit a company or redirect thinking about the situation. These are widely used in digital marketing to find points for improvement.
 
 * _Predictive Analytics:_
+It is about the study of past and current data to make future predictions, usually mathematical, statistical and machine learning techniques are used to analyze the data and determine hidden trends. Many companies use it to guide future decisions.
 
 * _Real-time collection:_
 
