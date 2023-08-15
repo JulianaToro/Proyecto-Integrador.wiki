@@ -96,9 +96,25 @@ The user interface, in addition to being the starting point for a new experience
 
 # Bibliography
 
+_Definitions:_
+
+* Urrutia, D. (2020, January 30). What is insight. arimetrics. https://www.arimetrics.com/glossary-digital/insight
+* (Yes/f). Amazon.com. Retrieved on August 15, 2023, from https://aws.amazon.com/es/what-is/predictive-analytics/
+* IBM Documentation. (2021, April 8). ibm.com. https://www.ibm.com/docs/en/omegamon-networks/5.3.0?topic=configuration-understanding-how-real-time-data-is-collected
+* Dominguez, E. (s/f). Data Analysis Processes. Campusbigdata.com. Retrieved on August 15, 2023, from https://www.campusbigdata.com/big-data-blog/item/104-procesos-de-analisis-de-datos
+* Corrales, J. A. (2019, August 2). User interface or UI: what is it and what are its features? Rock Content - EN; Rock Content. https://rockcontent.com/es/blog/user-interface/
+* What is meant by technological infrastructure? (2021, August 31). Imagine Solutions Company. https://www.imagar.com/blog-desarrollo-web/que-se-entiende-por-infraestructura-tecnologica/
+* Systems integration: know its importance, its types and its challenges. (2021, September 14). SYDLE blog. https://www.sydle.com/en/blog/system-integration-6140d39a84679b13bf127a93
+
+
+_References:_
+
 * Mamani, Y. (2018). Business Intelligence: tools for decision-making in business processes. Micaela Bastidas National University of Apurimac.
 * Espino Timon, C. (2017). Predictive analysis: techniques and models used and applications of the same-Open Source tools that allow its use.
 * Medina La Plata, E.H. (2014). Business Intelligence: information as a competitive weapon.
 * Peña, S. (2017). Analysis of data. Bogota: AREANDINA. University Foundation of the Andean Area.
 * Proaño, M.F., Orellana, S.Y., & Martillo, I.O. (2018). Information systems and their importance in the digital transformation of the current company. Magazine spaces, 39(45).
 * Riquelme Santos, J.C., Ruiz, R., & Gilbert, K. (2006). Data mining: Concepts and trends. Artificial Intelligence: Ibero-American Journal of Artificial Intelligence, 10 (29), 11-18.
+* Ramírez-Acosta, K. (2017). Interface and user experience: important parameters for an effective design. Technology magazine on the move, 30, 49-54.
+* Albornoz, M. C., Berón, M., & Montejano, G. A. (2017, September). Graphic user interface: the user as the protagonist of the design. In XIX Workshop of Researchers in Computer Science (WICC 2017, ITBA, Buenos Aires).
+
