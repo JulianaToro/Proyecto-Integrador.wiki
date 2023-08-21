@@ -115,6 +115,9 @@ _Predictive Analytics (optional):_
 _Alerts and notifications (optional):_
 * Automatic sending of notifications in real time to users.
 
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/75d2e7a7-2c6b-435c-887a-61d0ce2a7486)
+
+
 ## 3.3.	Usability requirements
 
 _Intuitive interface:_
