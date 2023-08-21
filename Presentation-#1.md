@@ -23,6 +23,7 @@ When the insights are obtained, the software should present them in an understan
 
 To ensure data security and privacy, security measures such as authentication, authorization and encryption will be implemented. The service will be designed to be scalable and maintain high performance, even with large volumes of data.
 
+![image](Diagramas/Diagrama de arquitectura.png)
 
 ### 1.3.1. Product perspective
 The perspective of the product is an independent software system that is integrated into the technological environment of the client company. It is considered a key component to improve decision making, interacting with multiple internal and external data sources. The product is expected to be adaptable, capable of handling large volumes of data and providing real-time analytics for users with permitted access within the enterprise.
