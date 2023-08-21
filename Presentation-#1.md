@@ -6,6 +6,8 @@
 ## 1.1.	Purpose
 The purpose of this service is to provide companies with a comprehensive solution for decision-making based on real-time data. It allows keeping updated and relevant information, obtaining insights and visualizing them, this in order to improve efficiency in decision making, while the user learns more about their business and understands trends and opportunities.
 
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/1c311f3e-2a63-4f39-b234-526dac2da2c9)
+
 
 ## 1.2.	Scope
 This service ranges from the connection of databases compatible with the software to the visual presentation of insights through reports and dashboards. It includes real-time data collection from multiple sources, data processing and analysis, clear and concise display of relevant information. However, it does not take into account the environment of the user and his training for the understanding and interpretation of data.
