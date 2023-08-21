@@ -6,8 +6,9 @@
 ## 1.1.	Purpose
 The purpose of this service is to provide companies with a comprehensive solution for decision-making based on real-time data. It allows keeping updated and relevant information, obtaining insights and visualizing them, this in order to improve efficiency in decision making, while the user learns more about their business and understands trends and opportunities.
 
-![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/1c311f3e-2a63-4f39-b234-526dac2da2c9)
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/20cceb77-9d59-4216-a14a-e1eb99fee946)
 
+**Link:** https://www.canva.com/design/DAFsMH1Ji1g/jTVntbeK_dgs4AUL2FKD9g/edit?utm_content=DAFsMH1Ji1g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ## 1.2.	Scope
 This service ranges from the connection of databases compatible with the software to the visual presentation of insights through reports and dashboards. It includes real-time data collection from multiple sources, data processing and analysis, clear and concise display of relevant information. However, it does not take into account the environment of the user and his training for the understanding and interpretation of data.
@@ -115,8 +116,9 @@ _Predictive Analytics (optional):_
 _Alerts and notifications (optional):_
 * Automatic sending of notifications in real time to users.
 
-![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/75d2e7a7-2c6b-435c-887a-61d0ce2a7486)
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/67396688-927d-4862-9d4b-66e360344180)
 
+**Link:** https://www.canva.com/design/DAFsMDd04xM/1MDLzueKPwR1nWga60m5VQ/edit?utm_content=DAFsMDd04xM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ## 3.3.	Usability requirements
 
