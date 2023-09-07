@@ -1,0 +1,18 @@
+# Solution design + Functionality preview 
+
+## 1. Architecture & Data 
+### 1.1. Deployment Diagram
+
+
+### 1.2. Component Diagram 
+
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/8d19fc90-f777-45c3-bf13-cfb0903c9906)
+
+
+### 1.3. Data Model
+
+
+## 2. Mockups
+
+
+
