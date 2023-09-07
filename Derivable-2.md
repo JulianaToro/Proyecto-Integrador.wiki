@@ -1,6 +1,6 @@
 # Solution design + Functionality preview 
 
-## 1. Architecture & Data 
+## Section 1. Architecture & Data 
 ### 1.1. Deployment Diagram
 
 
@@ -12,7 +12,7 @@
 ### 1.3. Data Model
 
 
-## 2. Mockups
+## Section 2. Mockups
 
 
 
