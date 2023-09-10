@@ -14,5 +14,9 @@
 
 ## Section 2. Mockups
 
+## Section 3. Readme File 
 
+## Section 4. Video
+
+## Section 5. Project Management
 
