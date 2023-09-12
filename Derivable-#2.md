@@ -24,16 +24,16 @@ _Link:_
 https://eafit-my.sharepoint.com/:v:/g/personal/siortizh_eafit_edu_co/EWmADr6BkmJLnMZJw_sgaNgBGSAkyLaxF5T09Q04On6AhA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=URMf6g
 
 ## Section 5. Project Management
-* **Weekly:**
+**Weekly:**
 https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
 
 
-* **Retrospective:**
+**Retrospective:**
 
-What should we continue to do (best practices)? 
+* What should we continue to do (best practices)? 
 
-What should we start doing (process improvements)? 
+* What should we start doing (process improvements)? 
 
-What should we stop doing (process problems and bottlenecks)?). 
+* What should we stop doing (process problems and bottlenecks)?). 
 
-* **Requirements:**
+**Requirements:**
