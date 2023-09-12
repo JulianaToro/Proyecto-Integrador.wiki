@@ -11,6 +11,8 @@
 
 ### 1.3. Data Model
 
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/226d7658-eaf2-4a98-a2c6-2f78877f98cc)
+
 
 ## Section 2. Mockups
 
