@@ -10,7 +10,7 @@ Through this diagram it is shown the nodes included within the project, the clie
 
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/8d19fc90-f777-45c3-bf13-cfb0903c9906)
 
-
+In this diagram you can see the process of the software components and how they interact with each other. It starts at the client's web layer with the authentication of the client, be it the company or a company employee (user). Then move on to the data management layer where you will find the database provided by the company and the database of registered customers. It moves to the last layer of analytics & Bi in which the information is processed and reports and dashboards are obtained, in addition to allowing queries to be made. Finally, it returns to the client's web layer where everything obtained in the analytics & Bi layer would be displayed.
 
 ### 1.3. Data Model
 
