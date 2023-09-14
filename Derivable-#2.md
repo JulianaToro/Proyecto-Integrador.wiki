@@ -30,10 +30,16 @@ https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
 
 **Retrospective:**
 
-* What should we continue to do (best practices)? 
+* What should we continue to do (best practices)?
 
-* What should we start doing (process improvements)? 
+We must continue to distribute tasks without ceasing to agree on our points of view.
+
+* What should we start doing (process improvements)?
+
+We should begin to comply with what is assigned to each one with more time in advance of deliveries.
 
 * What should we stop doing (process problems and bottlenecks)?). 
+
+We must stop finishing deliveries at the last minute.
 
 **Requirements:**
