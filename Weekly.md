@@ -10,9 +10,9 @@ We have an idea but we don't know if we can complete it because there are only t
 
 ## Juliana Toro
 _**What are you going to do this week?**_
-
+I programed the meeting and register the problem area to focus on.
 _**Are there any obstacles in the way?**_
-
+No, it is about defining the scope according to the requirements
 
 # Week #3
 ## Sara Isabel Ortiz Henao
@@ -31,11 +31,13 @@ This is the probability that we do not have a company's database, so the develop
 
 ## Juliana Toro
 **_What did you do last week?_**
+We focus on the business side of the solution
 
 **_What are you going to do this week?_**
+To look further information about the deployment 
 
 **_Are there any obstacles in the way?_**
-
+The looking process for the database
 
 # Week #4
 ## Sara Isabel Ortiz Henao
@@ -53,6 +55,7 @@ There are many things to do and I have another project to deliver in addition to
 
 ## Juliana Toro
 **_What did you do last week?_**
+
 
 **_What are you going to do this week?_**
 
