@@ -16,6 +16,7 @@ In this diagram you can see the process of the software components and how they 
 
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/226d7658-eaf2-4a98-a2c6-2f78877f98cc)
 
+The data model shows the four main elements for DataYa which are companies, user, data and reports / dashboards. For each element, the information that will be entered into the different layers of the project is shown.
 
 ## Section 2. Mockups
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/bfa3a78724ddb0ee3ff9842483647a1829e3c13d/Diagramas/mockup1.png)
