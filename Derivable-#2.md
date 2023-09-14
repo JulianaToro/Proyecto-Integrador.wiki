@@ -52,3 +52,4 @@ We should begin to comply with what is assigned to each one with more time in ad
 We must stop finishing deliveries at the last minute.
 
 **Requirements:**
+https://github.com/users/JulianaToro/projects/2/views/2
