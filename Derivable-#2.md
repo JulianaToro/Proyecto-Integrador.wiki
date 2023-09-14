@@ -2,7 +2,7 @@
 
 ## Section 1. Architecture & Data 
 ### 1.1. Deployment Diagram
-
+![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/bfa3a78724ddb0ee3ff9842483647a1829e3c13d/Diagramas/deployment.png)
 
 ### 1.2. Component Diagram 
 
