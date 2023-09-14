@@ -18,6 +18,9 @@
 
 ## Section 3. Readme File 
 
+_Link:_
+https://github.com/JulianaToro/Proyecto-Integrador/blob/main/Code/README.md
+
 ## Section 4. Video
 
 _Link:_
