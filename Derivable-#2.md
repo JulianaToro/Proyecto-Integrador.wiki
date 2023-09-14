@@ -15,6 +15,8 @@
 
 
 ## Section 2. Mockups
+![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/bfa3a78724ddb0ee3ff9842483647a1829e3c13d/Diagramas/mockup1.png)
+![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/bfa3a78724ddb0ee3ff9842483647a1829e3c13d/Diagramas/mockup2.png)
 
 ## Section 3. Readme File 
 
