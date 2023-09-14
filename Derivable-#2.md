@@ -4,9 +4,12 @@
 ### 1.1. Deployment Diagram
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/bfa3a78724ddb0ee3ff9842483647a1829e3c13d/Diagramas/deployment.png)
 
+Through this diagram it is shown the nodes included within the project, the client interact with the node of visualization, this node requires the information from the node with the analytics component, and this nodes requires the information from the data base in the last node
+
 ### 1.2. Component Diagram 
 
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/8d19fc90-f777-45c3-bf13-cfb0903c9906)
+
 
 
 ### 1.3. Data Model
