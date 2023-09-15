@@ -55,13 +55,13 @@ There are many things to do and I have another project to deliver in addition to
 
 ## Juliana Toro
 **_What did you do last week?_**
-The diagrams and documentation for the first deliverable
-
+The diagrams and documentation for the first delivable
 
 **_What are you going to do this week?_**
+Looking for more information about the implementation of the functionalities planned
 
 **_Are there any obstacles in the way?_**
-
+The time available for the project should be more to incorporate more fuctionalities
 
 # Week #5
 ## Sara Isabel Ortiz Henao
@@ -79,10 +79,13 @@ There are quite a few things missing for delivery, especially section 3.
 
 ## Juliana Toro
 **_What did you do last week?_**
+To look for information necessary for the project
 
 **_What are you going to do this week?_**
+To look for information necessary for the project because we requiere a lot of knowledge to implement it
 
 **_Are there any obstacles in the way?_**
+Sources of information and recommedations
 
 
 # Week #6
@@ -101,10 +104,13 @@ The delivery date is next week so almost everything should be ready but several 
 
 ## Juliana Toro
 **_What did you do last week?_**
+Finishing details about the documentation
 
 **_What are you going to do this week?_**
+Defined with more clarity the architecture 
 
 **_Are there any obstacles in the way?_**
+The knowlegde required for the solution
 
 
 # Week #7
@@ -123,10 +129,13 @@ We do not know what to advance from the code for this derivable.
 
 ## Juliana Toro
 **_What did you do last week?_**
+Defining the daba base for the project
 
 **_What are you going to do this week?_**
+Review the APIs selection for the visualization node
 
 **_Are there any obstacles in the way?_**
+We need to look for the implementation
 
 
 # Week #8
@@ -145,11 +154,13 @@ We are not sure which PAIs are the best option since we have not used most of th
 
 ## Juliana Toro
 **_What did you do last week?_**
+Review the planning and the advance of the project
 
 **_What are you going to do this week?_**
+Finish the video recording for the feedback
 
 **_Are there any obstacles in the way?_**
-
+Communication was not as easy as always because of time disponibility 
 
 # Week #9
 ## Sara Isabel Ortiz Henao
@@ -167,7 +178,10 @@ I don't have much time for quizzes on other subjects and I couldn't be in last w
 
 ## Juliana Toro
 **_What did you do last week?_**
+Finish the documentation for the second deliverable
 
 **_What are you going to do this week?_**
+Coordinate and planning the implementation for the following weeks 
 
 **_Are there any obstacles in the way?_**
+The coordination about timing with my partner in this project
