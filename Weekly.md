@@ -55,6 +55,7 @@ There are many things to do and I have another project to deliver in addition to
 
 ## Juliana Toro
 **_What did you do last week?_**
+The diagrams and documentation for the first deliverable
 
 
 **_What are you going to do this week?_**
