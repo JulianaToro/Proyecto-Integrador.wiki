@@ -26,3 +26,23 @@ The data model shows the four main elements for DataYa which are companies, user
 4.1. Backlog
 
 4.2. Weekly Meetings
+## Section 5. Project Management
+**Weekly:**
+https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
+
+
+**Retrospective:**
+
+* What should we continue to do (best practices)?
+
+We must communicate better to achieve the best development possible to solve the problem
+
+* What should we start doing (process improvements)?
+
+We should get feedback to improve the development of the solution
+
+* What should we stop doing (process problems and bottlenecks)?). 
+
+Technologies that we don't know or that we haven't used before
+**Requirements:**
+https://github.com/users/JulianaToro/projects/2/views/2
