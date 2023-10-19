@@ -185,3 +185,83 @@ Coordinate and planning the implementation for the following weeks
 
 **_Are there any obstacles in the way?_**
 The coordination about timing with my partner in this project
+
+# Week #10
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+
+_**What are you going to do this week?**_
+
+
+_**Are there any obstacles in the way?**_
+
+
+## Juliana Toro
+**_What did you do last week?_**
+
+
+**_What are you going to do this week?_**
+
+
+**_Are there any obstacles in the way?_**
+
+# Week #11
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+
+_**What are you going to do this week?**_
+
+
+_**Are there any obstacles in the way?**_
+
+
+## Juliana Toro
+**_What did you do last week?_**
+
+
+**_What are you going to do this week?_**
+
+
+**_Are there any obstacles in the way?_**
+
+# Week #12
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+
+_**What are you going to do this week?**_
+
+
+_**Are there any obstacles in the way?**_
+
+
+## Juliana Toro
+**_What did you do last week?_**
+
+
+**_What are you going to do this week?_**
+
+
+**_Are there any obstacles in the way?_**
+
+# Week #13
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+
+_**What are you going to do this week?**_
+
+
+_**Are there any obstacles in the way?**_
+
+
+## Juliana Toro
+**_What did you do last week?_**
+
+
+**_What are you going to do this week?_**
+
+
+**_Are there any obstacles in the way?_**
