@@ -189,79 +189,56 @@ The coordination about timing with my partner in this project
 # Week #10
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
-
-
 _**What are you going to do this week?**_
-
-
 _**Are there any obstacles in the way?**_
 
-
 ## Juliana Toro
-**_What did you do last week?_**
-
-
-**_What are you going to do this week?_**
-
-
-**_Are there any obstacles in the way?_**
+_**What did you do last week?**_
+To show the second deliverable
+_**What are you going to do this week?**_
+Planning the following steps and communicate them with Sara
+_**Are there any obstacles in the way?**_
+The unknown technologies
 
 # Week #11
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
-
-
 _**What are you going to do this week?**_
-
-
 _**Are there any obstacles in the way?**_
 
-
 ## Juliana Toro
-**_What did you do last week?_**
-
-
-**_What are you going to do this week?_**
-
-
-**_Are there any obstacles in the way?_**
+_**What did you do last week?**_
+Planning the following steps, the development planned  with Sara
+_**What are you going to do this week?**_
+To look for information about the selected technologies
+_**Are there any obstacles in the way?**_
+Any technical problems
 
 # Week #12
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
-
-
 _**What are you going to do this week?**_
-
-
 _**Are there any obstacles in the way?**_
 
-
 ## Juliana Toro
-**_What did you do last week?_**
-
-
-**_What are you going to do this week?_**
-
-
-**_Are there any obstacles in the way?_**
+_**What did you do last week?**_
+To familiarize with the technologies to use 
+_**What are you going to do this week?**_
+To start to implement them
+_**Are there any obstacles in the way?**_
+The basic knowledge about ceirtain technologies to use
 
 # Week #13
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
-
-
 _**What are you going to do this week?**_
-
-
 _**Are there any obstacles in the way?**_
 
-
 ## Juliana Toro
-**_What did you do last week?_**
+_**What did you do last week?**_
+To develop the base of the project
+_**What are you going to do this week?**_
+To fishish the implementation of the other elements for this deliverable
+_**Are there any obstacles in the way?**_
+A few technical things that needed to be changed
 
-
-**_What are you going to do this week?_**
-
-
-**_Are there any obstacles in the way?_**
