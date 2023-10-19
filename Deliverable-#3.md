@@ -20,6 +20,8 @@ The data model shows the four main elements for DataYa which are companies, user
 
 ## Section 3. Repository 
 
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/41ac6aea-46e5-45a1-8cfe-5cd2f01511ca)
+
 # Link: https://github.com/JulianaToro/Proyecto-Integrador
 
 ## Section 4. Video 
