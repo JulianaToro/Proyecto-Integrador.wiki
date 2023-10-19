@@ -19,11 +19,8 @@ The data model shows the four main elements for DataYa which are companies, user
 #Video Pitch: https://eafit.sharepoint.com/sites/Pruebas765/Documentos%20compartidos/General/Recordings/Entregable%203-20231019_145912-Meeting%20Recording.mp4?web=1 
 
 # Project Management
-##1. Backlog
+** Backlog**
 
-##2. Weekly Meetings
-
-## Section 5. Project Management
 **Weekly:**
 https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
 
