@@ -19,7 +19,8 @@ The data model shows the four main elements for DataYa which are companies, user
 #Video Pitch: https://eafit.sharepoint.com/:v:/s/Pruebas765/EVUdg3pOmcZLm3HxiThv0p0BnnVFcWIKM0wkS8j3fZTPIQ?e=bYcdAL
 
 # Project Management
-** Backlog**
+** Backlog:**
+https://github.com/users/JulianaToro/projects/3/views/1
 
 **Weekly:**
 https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
