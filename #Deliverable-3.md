@@ -16,7 +16,7 @@ In this diagram you can see the process of the software components and how they 
 
 The data model shows the four main elements for DataYa which are companies, user, data and reports / dashboards. For each element, the information that will be entered into the different layers of the project is shown.
 
-#Video Pitch: https://eafit.sharepoint.com/sites/Pruebas765/Documentos%20compartidos/General/Recordings/Entregable%203-20231019_145912-Meeting%20Recording.mp4?web=1 
+#Video Pitch: https://eafit.sharepoint.com/:v:/s/Pruebas765/EVUdg3pOmcZLm3HxiThv0p0BnnVFcWIKM0wkS8j3fZTPIQ?e=bYcdAL
 
 # Project Management
 ** Backlog**
