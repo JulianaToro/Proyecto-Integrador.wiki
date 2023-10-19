@@ -20,8 +20,10 @@ The data model shows the four main elements for DataYa which are companies, user
 
 ## Section 3. Repository 
 
+# Link: https://github.com/JulianaToro/Proyecto-Integrador
+
 ## Section 4. Video 
-#Video Pitch: https://eafit.sharepoint.com/:v:/s/Pruebas765/EVUdg3pOmcZLm3HxiThv0p0BnnVFcWIKM0wkS8j3fZTPIQ?e=bYcdAL
+# Video Pitch: https://eafit.sharepoint.com/:v:/s/Pruebas765/EVUdg3pOmcZLm3HxiThv0p0BnnVFcWIKM0wkS8j3fZTPIQ?e=bYcdAL
 
 ## Section 5. Project Management 
 
