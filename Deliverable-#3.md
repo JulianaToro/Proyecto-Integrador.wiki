@@ -22,14 +22,14 @@ The data model shows the four main elements for DataYa which are companies, user
 
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/41ac6aea-46e5-45a1-8cfe-5cd2f01511ca)
 
-# Link: https://github.com/JulianaToro/Proyecto-Integrador
+**Link:** https://github.com/JulianaToro/Proyecto-Integrador
 
 ## Section 4. Video 
-# Video Pitch: https://eafit.sharepoint.com/:v:/s/Pruebas765/EVUdg3pOmcZLm3HxiThv0p0BnnVFcWIKM0wkS8j3fZTPIQ?e=bYcdAL
+**Video Pitch:** https://eafit.sharepoint.com/:v:/s/Pruebas765/EVUdg3pOmcZLm3HxiThv0p0BnnVFcWIKM0wkS8j3fZTPIQ?e=bYcdAL
 
 ## Section 5. Project Management 
 
-** Backlog:**
+**Backlog:**
 https://github.com/users/JulianaToro/projects/3/views/1
 
 
