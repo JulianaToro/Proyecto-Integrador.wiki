@@ -16,11 +16,18 @@ In this diagram you can see the process of the software components and how they 
 
 The data model shows the four main elements for DataYa which are companies, user, data and reports / dashboards. For each element, the information that will be entered into the different layers of the project is shown.
 
+## Section 2. Corporate Image 
+
+## Section 3. Repository 
+
+## Section 4. Video 
 #Video Pitch: https://eafit.sharepoint.com/:v:/s/Pruebas765/EVUdg3pOmcZLm3HxiThv0p0BnnVFcWIKM0wkS8j3fZTPIQ?e=bYcdAL
 
-# Project Management
+## Section 5. Project Management 
+
 ** Backlog:**
 https://github.com/users/JulianaToro/projects/3/views/1
+
 
 **Weekly:**
 https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
@@ -39,5 +46,7 @@ We should get feedback to improve the development of the solution
 * What should we stop doing (process problems and bottlenecks)?). 
 
 Technologies that we don't know or that we haven't used before
+
+
 **Requirements:**
 https://github.com/users/JulianaToro/projects/2/views/2
