@@ -17,7 +17,7 @@ In this diagram you can see the process of the software components and how they 
 The data model shows the four main elements for DataYa which are companies, user, data and reports / dashboards. For each element, the information that will be entered into the different layers of the project is shown.
 
 ## Section 2. Corporate Image 
-
+Here it is shown the logo of the solution as the corporate image designed.
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/0487211a4919679bb323ed2b665509d6c3b89331/Diagrams/Imagen%20corporativa.png)
 ## Section 3. Repository 
 
