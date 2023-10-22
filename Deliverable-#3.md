@@ -18,6 +18,7 @@ The data model shows the four main elements for DataYa which are companies, user
 
 ## Section 2. Corporate Image 
 
+![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/0487211a4919679bb323ed2b665509d6c3b89331/Diagrams/Imagen%20corporativa.png)
 ## Section 3. Repository 
 
 ![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/41ac6aea-46e5-45a1-8cfe-5cd2f01511ca)
@@ -41,7 +42,7 @@ https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
 
 * What should we continue to do (best practices)?
 
-We must communicate better to achieve the best development possible to solve the problem
+We must communicate better to achieve the best development possible to solve the problem for the last deliverable 
 
 * What should we start doing (process improvements)?
 
