@@ -189,8 +189,16 @@ The coordination about timing with my partner in this project
 # Week #10
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
+
+I saw several tutorials to work on the project in AWS
+
 _**What are you going to do this week?**_
+
+I'm going to see what technologies and tools I'm going to implement for my part.
+
 _**Are there any obstacles in the way?**_
+
+I think I should carry out the work locally since I have managed to work with AWS
 
 ## Juliana Toro
 _**What did you do last week?**_
@@ -203,12 +211,22 @@ The unknown technologies
 # Week #11
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
+
+I decided to start the code locally and not in the cloud, use Django and then see how to upload the data to the cloud
+
 _**What are you going to do this week?**_
+
+I am going to make the database for user registration in MySQL workbench
+
 _**Are there any obstacles in the way?**_
+
+I don't know much about how to make the front of a web page.
+
+Much is missing from the project, especially the front
 
 ## Juliana Toro
 _**What did you do last week?**_
-Planning the following steps, the development planned  with Sara
+Planning the following steps, the development planned with Sara
 _**What are you going to do this week?**_
 To look for information about the selected technologies
 _**Are there any obstacles in the way?**_
@@ -217,8 +235,16 @@ Any technical problems
 # Week #12
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
+
+Get the user registration ready with your database
+
 _**What are you going to do this week?**_
+
+I will login and search for libraries and algorithms for data analysis
+
 _**Are there any obstacles in the way?**_
+
+I'm having trouble connecting to multiple databases.
 
 ## Juliana Toro
 _**What did you do last week?**_
@@ -231,8 +257,16 @@ The basic knowledge about ceirtain technologies to use
 # Week #13
 ## Sara Isabel Ortiz Henao
 _**What did you do last week?**_
+
+I did the login and found some useful libraries for analyzing a sales database.
+
 _**What are you going to do this week?**_
+
+I made a code to analyze a sales database
+
 _**Are there any obstacles in the way?**_
+
+I have not been able to test the analysis code without the enterprise database
 
 ## Juliana Toro
 _**What did you do last week?**_
