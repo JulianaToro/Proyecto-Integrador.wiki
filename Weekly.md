@@ -276,3 +276,89 @@ To fishish the implementation of the other elements for this deliverable
 _**Are there any obstacles in the way?**_
 A few technical things that needed to be changed
 
+
+
+# Week #14
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+_**What are you going to do this week?**_
+
+_**Are there any obstacles in the way?**_
+
+## Juliana Toro
+_**What did you do last week?**_
+Review the las deliverable
+_**What are you going to do this week?**_
+Research about the generation of a demo data base 
+_**Are there any obstacles in the way?**_
+Technical knowledge
+
+# Week #15
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+_**What are you going to do this week?**_
+
+_**Are there any obstacles in the way?**_
+
+## Juliana Toro
+_**What did you do last week?**_
+Review the las deliverable
+_**What are you going to do this week?**_
+Research about the generation of a demo data base 
+_**Are there any obstacles in the way?**_
+Technical knowledge
+
+# Week #16
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+_**What are you going to do this week?**_
+
+_**Are there any obstacles in the way?**_
+
+## Juliana Toro
+_**What did you do last week?**_
+Research about the generation of a demo data base 
+_**What are you going to do this week?**_
+Create the demo data base 
+_**Are there any obstacles in the way?**_
+None
+
+
+# Week #17
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+_**What are you going to do this week?**_
+
+_**Are there any obstacles in the way?**_
+
+## Juliana Toro
+_**What did you do last week?**_
+Create the demo data base 
+_**What are you going to do this week?**_
+Change the fuctionalities of the dashboard with the new data
+_**Are there any obstacles in the way?**_
+Technical knowledge
+
+
+# Week #18
+## Sara Isabel Ortiz Henao
+_**What did you do last week?**_
+
+_**What are you going to do this week?**_
+
+_**Are there any obstacles in the way?**_
+
+## Juliana Toro
+_**What did you do last week?**_
+Review the last details
+_**What are you going to do this week?**_
+The project is finished
+_**Are there any obstacles in the way?**_
+None
+
+
+
