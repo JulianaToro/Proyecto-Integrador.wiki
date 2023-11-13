@@ -68,15 +68,15 @@ https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
 
 * What should we continue to do (best practices)?
 
-We must communicate better to achieve the best development possible to solve the problem for the last deliverable 
+Communication as a strong asset and requirement for development work
 
 * What should we start doing (process improvements)?
 
-We should get feedback to improve the development of the solution
+For future projects, a strong basis of technical knowledge is an advantaje otherwise it is required a self-drive to learn quickly
 
 * What should we stop doing (process problems and bottlenecks)?). 
 
-Technologies that we don't know or that we haven't used before
+For future projects, avoid dead time in the development
 
 
 ## 8. Sprint Review
