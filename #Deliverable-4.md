@@ -44,38 +44,42 @@ PENDIENTE
 Comment / Observation	Possible improvement action	Improvement implementation
  (Yes / No)
 		
-		
-		
+
 ## 5. Repository
 
-[In GitHub should be the repository with the commits of each of the members. In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed). 
+![image](https://github.com/JulianaToro/Proyecto-Integrador/assets/93448472/41ac6aea-46e5-45a1-8cfe-5cd2f01511ca)
 
-In the README file indicate: 
-- The libraries that must be installed before running the program. The commands (with their respective parameters, if required) to install the libraries. 
-- The commands (with their respective parameters, if required) to run the program.] 
-
+**Link:** https://github.com/JulianaToro/Proyecto-Integrador
 
 ## 6. Video
-
-![video](https://youtu.be/BOZf5YHAATA)
-
+**Video Pitch:** https://youtu.be/BOZf5YHAATA
 
 ## 7. Project Management
 
-7.1. Backlog
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.] 
+**Backlog:**
+https://github.com/users/JulianaToro/projects/3/views/1
 
 
-7.2. Weekly Meetings
-[Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded].
+**Weekly:**
+https://github.com/JulianaToro/Proyecto-Integrador/wiki/Weekly
 
 
-7.3. Retrospective
-[Record Sprint Restrospective after the Sprint Review. Answer the questions: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?].
+**Retrospective:**
+
+* What should we continue to do (best practices)?
+
+We must communicate better to achieve the best development possible to solve the problem for the last deliverable 
+
+* What should we start doing (process improvements)?
+
+We should get feedback to improve the development of the solution
+
+* What should we stop doing (process problems and bottlenecks)?). 
+
+Technologies that we don't know or that we haven't used before
 
 
-
-8. Sprint Review
+## 8. Sprint Review
 
 [1. Pitch from a single team member.
 2. Demo of functionality by member, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
