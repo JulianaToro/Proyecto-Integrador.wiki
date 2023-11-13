@@ -7,9 +7,10 @@
 PENDIENTE
 
 
-2. Poster
+## 2. Poster
+The following image is the one pager poster of the project:
 
-https://github.com/JulianaToro/Proyecto-Integrador/blob/5456f32ca8ac9d7c9061fb984c00f9ee44a4c8b9/Diagrams/Poster%20entrega%204.png
+![image](https://github.com/JulianaToro/Proyecto-Integrador/blob/5456f32ca8ac9d7c9061fb984c00f9ee44a4c8b9/Diagrams/Poster%20entrega%204.png)
 
 
 
@@ -33,7 +34,7 @@ In this diagram you can see the process of the software components and how they 
 Through this diagram it is shown the nodes included within the project, the client interact with the node of visualization, this node requires the information from the node with the analytics component, and this nodes requires the information from the data base in the last node
 
 
-4. Usability analysis
+## 4. Usability analysis
 
 PENDIENTE
 
@@ -45,7 +46,7 @@ Comment / Observation	Possible improvement action	Improvement implementation
 		
 		
 		
-5. Repository
+## 5. Repository
 
 [In GitHub should be the repository with the commits of each of the members. In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed). 
 
@@ -54,12 +55,12 @@ In the README file indicate:
 - The commands (with their respective parameters, if required) to run the program.] 
 
 
-6. Video
+## 6. Video
 
 ![video](https://youtu.be/BOZf5YHAATA)
 
 
-7. Project Management
+## 7. Project Management
 
 7.1. Backlog
 [Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.] 
