@@ -9,7 +9,7 @@ PENDIENTE
 
 2. Poster
 
-
+https://github.com/JulianaToro/Proyecto-Integrador/blob/5456f32ca8ac9d7c9061fb984c00f9ee44a4c8b9/Diagrams/Poster%20entrega%204.png
 
 3. System design
 
