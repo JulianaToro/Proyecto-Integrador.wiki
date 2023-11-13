@@ -80,6 +80,4 @@ For future projects, avoid dead time in the development
 
 
 ## 8. Sprint Review
-
-[1. Pitch from a single team member.
-2. Demo of functionality by member, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
+https://eafit.sharepoint.com/:v:/s/Pruebas765/EcRjCeVK2ahEr1dG9c6bs2EBdLbBKXMPOtxFsK-nSAtJiA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=fymuuY
