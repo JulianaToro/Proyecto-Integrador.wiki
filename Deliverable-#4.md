@@ -1,13 +1,21 @@
-1. Project requirements
-
-| Requirement identifier | Requirement | Developed |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+# Deliverable 4: PMV + Documentation
 
 
+## 1. Project requirements
 
-PENDIENTE
+| Requirement identifier | Requirement | Developed (Yes / No) |
+| :---         |     :---      |          ---: |
+| Singup   | user registration form     | Yes   |
+| Login    | login form for user       | Yes      |
+| Analytical database   | database to store the analyzes carried out     | Yes   |
+| User database    | database with registered users       | Yes      |
+| Automatic data analysis   | Automatic analysis with algorithms for a business database     | Yes   |
+| Report generation    | General reports obtained from the business database     | No      |
+| Enterprise database   | Database with information about a company to analyze    | Yes   |
+| Dashboards    | dashboard with tables and graphs that explain the analysis      | Yes      |
+| Large data support   | AWS cloud development to support large volumes of data    | No   |
+| Front end of the page    | Front html of the screens required for the project      | No      |
+
 
 
 ## 2. Poster
@@ -42,9 +50,9 @@ Through this diagram it is shown the nodes included within the project, the clie
 
 | Comment/Observation | Possible improvement action | Improvement implementation (Yes / No) |
 | :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
-		
+|  DataYa is designed only for one type of database so it is not for any company.  | Be able to analyze various types of databases     | Yes    |
+|  It is a very good project but very extensive    | remove some features that are not so necessary       | Yes      |
+
 
 ## 5. Repository
 
