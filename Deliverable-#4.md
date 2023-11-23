@@ -1,6 +1,9 @@
 1. Project requirements
 
-[List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the development of the project, add them to this table as well. The requirements must be written in the correct format.]
+| Requirement identifier | Requirement | Developed |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
 
 
 
@@ -36,13 +39,11 @@ Through this diagram it is shown the nodes included within the project, the clie
 
 ## 4. Usability analysis
 
-PENDIENTE
 
-
-[Perform a usability analysis of the solution. Capture information of users interacting with the solution and fill in the following table.]
-
-Comment / Observation	Possible improvement action	Improvement implementation
- (Yes / No)
+| Comment/Observation | Possible improvement action | Improvement implementation (Yes / No) |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
 		
 
 ## 5. Repository
